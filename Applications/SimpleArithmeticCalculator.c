@@ -1,18 +1,40 @@
 #include<stdio.h>
-#include<math.h>
 int main()
 {
+    int a,b,choice;
+    printf("Enter two numbers:");
+    scanf("%d%d",&a,&b);
 
-    int a,b,c,d;
-    printf("ENTER a,b,c,d");
-    scanf("%d %d %d %d",&a,&b,&c,&d);
-    if (a>b && a>c && a>d)
-     printf("largest number =%d",a);
-    if (d>b && d>c && d>a)
-     printf("largest number =");
-    if (c>b && c>a && a>d)
-     printf("largest number =");
-    if (b>a && b>c && b>d)
-    printf("largest number =");
-    return 0;   
+    printf("1. Addition\n");
+    printf("2. Subtraction\n");
+    printf("3. Multiplication\n");
+    printf("4. Division\n");
+    printf("5. modulus\n");
+
+    printf("Enter your choice:");
+    scanf("%d",&choice);
+
+    switch(choice)
+    {
+        case 1:
+        printf("Addition=%d",a+b);
+        break;
+        case 2:
+        printf("Subtraction=%d",a-b);
+        break;
+        case 3:
+        printf("Multiplication=%d",a*b);
+        break;
+        case 4:
+        printf("Division=%d", a/b);
+        break;
+        case 5:
+        printf("Modulus=%b",a%b);
+        break;
+        default:
+        printf("Invalid input");
+        break;
+
+    }
+return 0;
 }
